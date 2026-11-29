@@ -1,6 +1,7 @@
 package com.example.interfaz
 
 import android.Manifest
+import android.content.Context
 import android.content.Intent
 import android.content.pm.PackageManager
 import android.net.Uri
@@ -11,12 +12,18 @@ import android.widget.ImageButton
 import androidx.appcompat.app.AppCompatActivity
 
 class MainActivity : AppCompatActivity() {
+
+    private var esperarAlVolver = false
+
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         setContentView(R.layout.activity_main)
 
+        val sharedPreferences = getSharedPreferences("AppPrefs", Context.MODE_PRIVATE)
+
         fun hacerLlamada() {
-            val intent = Intent(Intent.ACTION_CALL, Uri.parse("tel:112"))
+            val telefono = sharedPreferences.getString("PHONE_KEY", "112") ?: "112"
+            val intent = Intent(Intent.ACTION_CALL, Uri.parse("tel:$telefono"))
             startActivity(intent)
         }
 
@@ -47,7 +54,16 @@ class MainActivity : AppCompatActivity() {
         }
 
         findViewById<Button>(R.id.btnConfig).setOnClickListener {
+            esperarAlVolver = true
             startActivity(Intent(this, ConfigActivity::class.java))
+        }
+    }
+
+    override fun onResume() {
+        super.onResume()
+        if (esperarAlVolver) {
+            esperarAlVolver = false
+            Thread.sleep(1000)
         }
     }
 }
