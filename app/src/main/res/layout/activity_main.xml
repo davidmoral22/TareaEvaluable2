@@ -4,88 +4,128 @@
     xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:orientation="vertical"
-    android:gravity="center_horizontal"
-    android:padding="24dp"
     android:background="@drawable/fondo"
+    android:gravity="center_horizontal"
+    android:orientation="vertical"
+    android:padding="24dp"
     tools:context=".MainActivity">
 
     <ImageView
         android:layout_width="120dp"
         android:layout_height="120dp"
+        android:layout_marginTop="36dp"
+        android:layout_marginBottom="16dp"
         android:src="@drawable/logo"
-        android:layout_marginTop="50dp"
-        android:layout_marginBottom="30dp"
-        android:contentDescription="Logotipo Android" />
+        app:tint="#FF5252" />
+
+    <TextView
+        android:id="@+id/tvSaludoMain"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="20dp"
+        android:text="Proyecto 2 - David"
+        android:textColor="#FF5252"
+        android:textSize="20sp"
+        android:textStyle="bold" />
 
     <androidx.cardview.widget.CardView
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:layout_marginBottom="40dp"
+        android:layout_marginBottom="20dp"
+        app:cardBackgroundColor="#E61A1A1D"
         app:cardCornerRadius="20dp"
-        app:cardElevation="6dp"
-        app:cardBackgroundColor="#CCFFFFFF">
+        app:cardElevation="6dp">
 
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:orientation="horizontal"
             android:gravity="center"
-            android:padding="16dp">
+            android:orientation="horizontal"
+            android:padding="14dp">
 
             <ImageButton
                 android:id="@+id/btnLlamar"
-                android:layout_width="50dp"
-                android:layout_height="50dp"
-                android:background="?attr/selectableItemBackgroundBorderless"
-                android:src="@drawable/ic_call"
-                android:scaleType="centerInside"
+                android:layout_width="52dp"
+                android:layout_height="52dp"
                 android:layout_margin="8dp"
-                android:contentDescription="Llamar" />
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:contentDescription="Llamar"
+                android:scaleType="centerInside"
+                android:src="@drawable/ic_call"
+                app:tint="#FF5252" />
 
             <ImageButton
                 android:id="@+id/btnWeb"
-                android:layout_width="50dp"
-                android:layout_height="50dp"
-                android:background="?attr/selectableItemBackgroundBorderless"
-                android:src="@drawable/ic_web"
-                android:scaleType="centerInside"
+                android:layout_width="52dp"
+                android:layout_height="52dp"
                 android:layout_margin="8dp"
-                android:contentDescription="Web" />
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:contentDescription="Web"
+                android:scaleType="centerInside"
+                android:src="@drawable/ic_web"
+                app:tint="#FF5252" />
 
             <ImageButton
                 android:id="@+id/btnYoutube"
-                android:layout_width="50dp"
-                android:layout_height="50dp"
-                android:background="?attr/selectableItemBackgroundBorderless"
-                android:src="@drawable/ic_you"
-                android:scaleType="centerInside"
+                android:layout_width="52dp"
+                android:layout_height="52dp"
                 android:layout_margin="8dp"
-                android:contentDescription="Correo" />
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:contentDescription="YouTube"
+                android:scaleType="centerInside"
+                android:src="@drawable/ic_you"
+                app:tint="#FF5252" />
 
             <ImageButton
                 android:id="@+id/btnMaps"
-                android:layout_width="50dp"
-                android:layout_height="50dp"
-                android:background="?attr/selectableItemBackgroundBorderless"
-                android:src="@drawable/ic_map"
-                android:scaleType="centerInside"
+                android:layout_width="52dp"
+                android:layout_height="52dp"
                 android:layout_margin="8dp"
-                android:contentDescription="Mapa" />
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:contentDescription="Mapa"
+                android:scaleType="centerInside"
+                android:src="@drawable/ic_map"
+                app:tint="#FF5252" />
 
         </LinearLayout>
     </androidx.cardview.widget.CardView>
 
     <Button
+        android:id="@+id/btnDados"
+        android:layout_width="240dp"
+        android:layout_height="52dp"
+        android:layout_marginBottom="12dp"
+        android:backgroundTint="#B71C1C"
+        android:elevation="4dp"
+        android:text="Juego de Dados"
+        android:textColor="#FFFFFF"
+        android:textSize="15sp"
+        android:textStyle="bold"
+        app:cornerRadius="28dp" />
+
+    <Button
+        android:id="@+id/btnChistes"
+        android:layout_width="240dp"
+        android:layout_height="52dp"
+        android:layout_marginBottom="12dp"
+        android:backgroundTint="#8E0000"
+        android:elevation="4dp"
+        android:text="Chistes con Voz"
+        android:textColor="#FFFFFF"
+        android:textSize="15sp"
+        android:textStyle="bold"
+        app:cornerRadius="28dp" />
+
+    <Button
         android:id="@+id/btnConfig"
         android:layout_width="240dp"
-        android:layout_height="55dp"
+        android:layout_height="52dp"
+        android:backgroundTint="#2B2B2B"
+        android:elevation="4dp"
         android:text="Configuración"
-        android:textSize="16sp"
+        android:textColor="#FFCDD2"
+        android:textSize="15sp"
         android:textStyle="bold"
-        app:cornerRadius="28dp"
-        android:backgroundTint="#1B4D3E"
-        android:textColor="#FFFFFF"
-        android:elevation="4dp" />
+        app:cornerRadius="28dp" />
 
 </LinearLayout>
