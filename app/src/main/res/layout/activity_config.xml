@@ -2,36 +2,98 @@
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:orientation="vertical"
+    android:background="@drawable/fondo"
     android:gravity="center"
+    android:orientation="vertical"
     android:padding="24dp">
 
     <TextView
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
+        android:layout_marginBottom="12dp"
         android:text="Configurar Teléfono"
+        android:textColor="#FF5252"
         android:textSize="20sp"
-        android:textStyle="bold"
-        android:layout_marginBottom="16dp"/>
+        android:textStyle="bold" />
 
     <EditText
         android:id="@+id/etPhoneConfig"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
+        android:layout_marginBottom="12dp"
         android:hint="Introduce número"
         android:inputType="phone"
-        android:layout_marginBottom="16dp"/>
+        android:textColor="#FFFFFF"
+        android:textColorHint="#CCCCCC" />
+
+    <RadioGroup
+        android:id="@+id/rgTipoUso"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="12dp"
+        android:orientation="horizontal">
+
+        <RadioButton
+            android:id="@+id/rbPersonal"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="16dp"
+            android:buttonTint="#FF5252"
+            android:checked="true"
+            android:text="Personal"
+            android:textColor="#FFFFFF" />
+
+        <RadioButton
+            android:id="@+id/rbTrabajo"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:buttonTint="#FF5252"
+            android:text="Trabajo"
+            android:textColor="#FFFFFF" />
+    </RadioGroup>
+
+    <CheckBox
+        android:id="@+id/cbConfirmarConfig"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="12dp"
+        android:buttonTint="#FF5252"
+        android:text="Confirmar configuración"
+        android:textColor="#FFFFFF" />
+
+    <DatePicker
+        android:id="@+id/dpFechaConfig"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="12dp"
+        android:calendarViewShown="false"
+        android:datePickerMode="spinner" />
+
+    <ProgressBar
+        android:id="@+id/pbConfig"
+        style="?android:attr/progressBarStyleHorizontal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="12dp"
+        android:max="100"
+        android:progress="0"
+        android:progressTint="#FF5252" />
 
     <Button
         android:id="@+id/btnSave"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="Guardar Preferencia"/>
+        android:backgroundTint="#B71C1C"
+        android:text="Guardar Preferencia"
+        android:textColor="#FFFFFF" />
 
     <Button
         android:id="@+id/btnReturn"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:layout_marginTop="8dp"
-        android:text="Volver"/>
+        android:backgroundTint="#2B2B2B"
+        android:text="Volver"
+        android:textColor="#FFCDD2" />
+
 </LinearLayout>
