@@ -57,6 +57,10 @@ class MainActivity : AppCompatActivity() {
             esperarAlVolver = true
             startActivity(Intent(this, ConfigActivity::class.java))
         }
+
+        findViewById<Button>(R.id.btnChistes).setOnClickListener {
+            startActivity(Intent(this, ChistesActivity::class.java))
+        }
     }
 
     override fun onResume() {
