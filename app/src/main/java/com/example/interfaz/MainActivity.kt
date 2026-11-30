@@ -28,17 +28,7 @@ class MainActivity : AppCompatActivity() {
         }
 
         findViewById<ImageButton>(R.id.btnLlamar).setOnClickListener {
-            if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.M) {
-
-                if (checkSelfPermission(Manifest.permission.CALL_PHONE) == PackageManager.PERMISSION_GRANTED) {
-                    hacerLlamada()
-                } else {
-                    requestPermissions(arrayOf(Manifest.permission.CALL_PHONE), 100)
-                }
-
-            } else {
-                hacerLlamada()
-            }
+            startActivity(Intent(this, CallActivity::class.java))
         }
 
         findViewById<ImageButton>(R.id.btnWeb).setOnClickListener {

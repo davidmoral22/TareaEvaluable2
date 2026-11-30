@@ -33,7 +33,7 @@ class CallActivity : AppCompatActivity() {
         setContentView(R.layout.activity_call)
 
         val btnMakeCall = findViewById<Button>(R.id.btnMakeCall)
-        val tvPhoneNumber = findViewById<TextView>(R.id.tvPhoneNumber)
+        val tvPhoneNumber = findViewById<TextView>(R.id.PhoneNumber)
 
         val sharedPreferences = getSharedPreferences("AppPrefs", Context.MODE_PRIVATE)
         phoneNumber = sharedPreferences.getString("PHONE_KEY", "112") ?: "112"

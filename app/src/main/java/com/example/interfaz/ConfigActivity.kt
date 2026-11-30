@@ -16,12 +16,12 @@ class ConfigActivity : AppCompatActivity() {
         super.onCreate(savedInstanceState)
         setContentView(R.layout.activity_config)
 
-        val etPhoneConfig = findViewById<EditText>(R.id.etPhoneConfig)
+        val etPhoneConfig = findViewById<EditText>(R.id.PhoneConfig)
         val btnSave = findViewById<Button>(R.id.btnSave)
         val btnReturn = findViewById<Button>(R.id.btnReturn)
-        val rbPersonal = findViewById<RadioButton>(R.id.rbPersonal)
-        val cbConfirmarConfig = findViewById<CheckBox>(R.id.cbConfirmarConfig)
-        val dpFechaConfig = findViewById<DatePicker>(R.id.dpFechaConfig)
+        val rbPersonal = findViewById<RadioButton>(R.id.Personal)
+        val cbConfirmarConfig = findViewById<CheckBox>(R.id.ConfirmarConfig)
+        val dpFechaConfig = findViewById<DatePicker>(R.id.datePicker)
         val pbConfig = findViewById<ProgressBar>(R.id.pbConfig)
 
         val sharedPreferences = getSharedPreferences("AppPrefs", Context.MODE_PRIVATE)

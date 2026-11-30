@@ -29,7 +29,7 @@ class ChistesActivity : AppCompatActivity(), TextToSpeech.OnInitListener {
         super.onCreate(savedInstanceState)
         setContentView(R.layout.activity_chistes)
 
-        val tvChiste = findViewById<TextView>(R.id.tvChiste)
+        val tvChiste = findViewById<TextView>(R.id.Chiste)
         val btnChiste = findViewById<Button>(R.id.btnChiste)
         val btnVolverChistes = findViewById<Button>(R.id.btnVolverChistes)
 

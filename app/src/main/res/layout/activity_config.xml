@@ -17,7 +17,7 @@
         android:textStyle="bold" />
 
     <EditText
-        android:id="@+id/etPhoneConfig"
+        android:id="@+id/PhoneConfig"
         android:layout_width="match_parent"
         android:layout_height="48dp"
         android:minHeight="48dp"
@@ -27,14 +27,14 @@
         android:textColorHint="#CCCCCC" />
 
     <RadioGroup
-        android:id="@+id/rgTipoUso"
+        android:id="@+id/TipoUso"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_marginBottom="12dp"
         android:orientation="horizontal">
 
         <RadioButton
-            android:id="@+id/rbPersonal"
+            android:id="@+id/Personal"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:layout_marginEnd="16dp"
@@ -44,7 +44,7 @@
             android:textColor="#FFFFFF" />
 
         <RadioButton
-            android:id="@+id/rbTrabajo"
+            android:id="@+id/Trabajo"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:buttonTint="#FF5252"
@@ -53,7 +53,7 @@
     </RadioGroup>
 
     <CheckBox
-        android:id="@+id/cbConfirmarConfig"
+        android:id="@+id/ConfirmarConfig"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_marginBottom="12dp"
@@ -62,12 +62,15 @@
         android:textColor="#FFFFFF" />
 
     <DatePicker
-        android:id="@+id/dpFechaConfig"
+        android:id="@+id/datePicker"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:layout_marginBottom="12dp"
+        android:layout_marginTop="12dp"
+        android:layout_marginBottom="16dp"
+        android:background="#FFFFFF"
         android:calendarViewShown="false"
-        android:datePickerMode="spinner" />
+        android:datePickerMode="spinner"
+        android:theme="@style/ThemeOverlay.AppCompat.Light" />
 
     <ProgressBar
         android:id="@+id/pbConfig"
