@@ -61,6 +61,9 @@ class MainActivity : AppCompatActivity() {
         findViewById<Button>(R.id.btnChistes).setOnClickListener {
             startActivity(Intent(this, ChistesActivity::class.java))
         }
+        findViewById<Button>(R.id.btnDados).setOnClickListener {
+            startActivity(Intent(this, DadosActivity::class.java))
+        }
     }
 
     override fun onResume() {
